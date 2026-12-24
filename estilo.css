@@ -1,0 +1,34 @@
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 500; src: url(BricolageGrotesque-Medium.ttf); font-display: swap; }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 700; src: url(BricolageGrotesque-Bold.ttf); font-display: swap; }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 800; src: url(BricolageGrotesque-ExtraBold.ttf); font-display: swap; }
+/* As cores do app: laranja é este aparelho, azul é o outro. */
+:root { --aqui: #ff5b37; --la: #bbdcff; --tinta: #17130f; --suave: #4a423b; --linha: #d5d0ca; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--tinta); font: 500 1.0625rem/1.6 "Bricolage Grotesque", system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+h1, h2 { font-weight: 800; line-height: 1.05; letter-spacing: -.03em; text-wrap: balance; margin: 0; }
+.faixa { padding: 1.25rem max(1.25rem, calc(50% - 32rem)); }
+.la { background: var(--la); }
+.aqui { background: var(--aqui); }
+.topo { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; }
+.marca { display: flex; align-items: center; gap: .6rem; margin-right: auto; font-weight: 800; font-size: 1.25rem; text-decoration: none; }
+.marca img { width: 2.25rem; }
+/* Início: as duas margens, uma por aparelho. */
+.margem h1, .margem h2 { font-size: clamp(2.6rem, 8vw, 5.5rem); }
+.margem p { max-width: 34rem; font-size: 1.2rem; margin: 1.25rem 0 0; }
+.margem.la { padding-block: clamp(2.5rem, 8vw, 5rem) clamp(3rem, 9vw, 6rem); }
+.margem.aqui { padding-block: clamp(3rem, 9vw, 6rem); }
+.planos { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 2.5rem; padding-block: 4rem; }
+.planos h2 { font-size: 2rem; margin-bottom: .75rem; }
+.planos p { margin: 0; max-width: 28rem; }
+/* Textos longos. */
+.texto { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+.texto h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); }
+.texto h2 { font-size: 1.5rem; margin-top: 2.75rem; }
+.texto .data { color: var(--suave); }
+.rolar { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--linha); }
+footer { border-top: 1px solid var(--linha); color: var(--suave); display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+@media (max-width: 30rem) { .marca { flex-basis: 100%; } }
