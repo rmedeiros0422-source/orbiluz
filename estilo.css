@@ -32,3 +32,4 @@ table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--linha); }
 footer { border-top: 1px solid var(--linha); color: var(--suave); display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 @media (max-width: 30rem) { .marca { flex-basis: 100%; } }
+.baixar { display: inline-block; padding: .9rem 1.6rem; border-radius: 1rem; background: var(--tinta); color: #fff; font-weight: 700; text-decoration: none; }
